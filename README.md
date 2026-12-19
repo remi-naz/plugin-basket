@@ -5,7 +5,7 @@ Claude Code plugins by Ridill.
 ## Add the marketplace
 
 ```
-/plugin marketplace add remi-naz/plugin-basket-claude
+/plugin marketplace add remi-naz/plugin-basket
 ```
 
 ## Plugins
