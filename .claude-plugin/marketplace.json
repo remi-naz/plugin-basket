@@ -13,7 +13,8 @@
       "description": "Spec-driven, test-first development: write a detailed spec with stable IDs, design tests from it, write failing tests, then implement until they pass.",
       "source": {
         "source": "github",
-        "repo": "remi-naz/trestle"
+        "repo": "remi-naz/trestle",
+        "ref": "v1.0.0"
       },
       "homepage": "https://github.com/remi-naz/trestle",
       "license": "MIT"
