@@ -18,7 +18,7 @@
       "source": {
         "source": "github",
         "repo": "remi-naz/trestle",
-        "ref": "v1.0.0"
+        "ref": "v1.1.0"
       },
       "homepage": "https://github.com/remi-naz/trestle",
       "license": "MIT"
